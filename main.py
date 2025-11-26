@@ -31,6 +31,6 @@ def decrypt(text, shift):
 
 # Calling the functions with te input
 if input_action == "encrypt":
-    print(encrypt(input_text, input_shift))
+    print(f'Encrypted text: {encrypt(input_text, input_shift)}')
 else:
-    print(decrypt(input_text, input_shift))
+    print(f'Decrypted text: {decrypt(input_text, input_shift)}')
